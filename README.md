@@ -28,11 +28,11 @@ Tâches à réaliser
 
 Tâche 1 : Création du serveur principal
 
-![img.png](img.png)
+![Capture1.PNG](captures/Capture1.PNG)
 
 Tâche 2 : Création du gestionnaire de client
 
-![img_3.png](img_3.png)
+![Capture2.PNG](captures/Capture2.PNG)
 
 Tâche 3 : Affichage et journalisation
 
@@ -47,6 +47,6 @@ Tests à réaliser
 ○ Le serveur ne bloque pas
 ○ Le nombre de threads actifs ne dépasse pas 5
 
-![img_2.png](img_2.png)
+![Capture3.PNG](captures/Capture3.PNG)
 
-![img_4.png](img_4.png)
+![Capture4.PNG](captures/Capture4.PNG)
